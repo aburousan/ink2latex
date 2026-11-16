@@ -64,6 +64,10 @@ The GitHub release has, for each model: the PyTorch checkpoint (`r3.pt`,
 - **Trained weights:** CC BY-NC-SA 4.0 ([WEIGHTS_LICENSE.md](WEIGHTS_LICENSE.md)),
   because they were trained on MathWriting: credit, no commercial use, and share
   adaptations under the same licence.
+- **Also MIT:** `demo/features.js` and `demo/photo.js` (turning strokes or a
+  photo into the model's input) are also available under the MIT licence, so
+  apps under any licence can feed the model ([demo/LICENSE-MIT](demo/LICENSE-MIT)).
+  This covers only those two files, not the weights.
 - Please credit **ink2latex by Kazi Abu Rousan** and **MathWriting** (Gervais et
   al., 2024, Google Research).
 
